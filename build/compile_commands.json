@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/devkumar/Downloads/papers/hull/Project/build",
+  "command": "/usr/bin/c++  -I/Users/devkumar/Downloads/papers/hull/Project/src -O3 -march=native -DNDEBUG -fno-omit-frame-pointer -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -Wno-unused-parameter -o CMakeFiles/cme_feed_handler.dir/src/main.cpp.o -c /Users/devkumar/Downloads/papers/hull/Project/src/main.cpp",
+  "file": "/Users/devkumar/Downloads/papers/hull/Project/src/main.cpp",
+  "output": "CMakeFiles/cme_feed_handler.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/devkumar/Downloads/papers/hull/Project/build",
+  "command": "/usr/bin/c++  -I/Users/devkumar/Downloads/papers/hull/Project/src -O3 -march=native -DNDEBUG -fno-omit-frame-pointer -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -Wno-unused-parameter -o CMakeFiles/cme_feed_handler.dir/src/multicast_receiver.cpp.o -c /Users/devkumar/Downloads/papers/hull/Project/src/multicast_receiver.cpp",
+  "file": "/Users/devkumar/Downloads/papers/hull/Project/src/multicast_receiver.cpp",
+  "output": "CMakeFiles/cme_feed_handler.dir/src/multicast_receiver.cpp.o"
+},
+{
+  "directory": "/Users/devkumar/Downloads/papers/hull/Project/build",
+  "command": "/usr/bin/c++  -I/Users/devkumar/Downloads/papers/hull/Project/src -O3 -march=native -DNDEBUG -fno-omit-frame-pointer -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -Wno-unused-parameter -o CMakeFiles/cme_feed_handler.dir/src/feed_simulator.cpp.o -c /Users/devkumar/Downloads/papers/hull/Project/src/feed_simulator.cpp",
+  "file": "/Users/devkumar/Downloads/papers/hull/Project/src/feed_simulator.cpp",
+  "output": "CMakeFiles/cme_feed_handler.dir/src/feed_simulator.cpp.o"
+}
+]

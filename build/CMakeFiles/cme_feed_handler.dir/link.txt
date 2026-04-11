@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG -fno-omit-frame-pointer -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cme_feed_handler.dir/src/main.cpp.o CMakeFiles/cme_feed_handler.dir/src/multicast_receiver.cpp.o CMakeFiles/cme_feed_handler.dir/src/feed_simulator.cpp.o -o cme_feed_handler
